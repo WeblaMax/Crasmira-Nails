@@ -11,8 +11,8 @@ Până pui pozele, în locul fiecăreia apare un chenar cu numele fișierului.
 | `despre.jpg` | portret sau masa de lucru (portret, ~800×1000) |
 | `galerie-01.jpg` … `galerie-12.jpg` | lucrări (categoria se setează din `data-cat`: `nude`, `french`, `color`) |
 | `og-image.jpg` | poza care apare când se distribuie linkul (1200×630) |
-| `favicon.png` | iconița site-ului |
-| `logo.png` | opțional, în locul logoului din text (vezi comentariul din header) |
+| `favicon.svg` | deja inclus — mâna din logo |
+| `logo.png` | opțional: logoul e deja redesenat vectorial în `index.html` |
 
 ## De completat
 Caută `[înlocuiește` în `index.html`: textul „Despre mine”, prețurile („de la ... lei”), recenziile, adresa exactă și harta, programul de lucru și domeniul (canonical/og:url).

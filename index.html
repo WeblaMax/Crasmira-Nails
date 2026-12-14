@@ -24,7 +24,7 @@
   <meta name="twitter:description" content="Manichiură curată, fresh & personalizată.">
   <meta name="twitter:image" content="images/og-image.jpg">
 
-  <link rel="icon" href="images/favicon.png">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 
   <script type="application/ld+json">
   {
@@ -191,7 +191,11 @@
       line-height: 1;
     }
     .logo img { height: 40px; width: auto; }
-    .logo-mark { width: 30px; height: 30px; color: var(--text); flex-shrink: 0; }
+    .logo .logo-mark { width: 26px; height: 44px; flex-shrink: 0; stroke: var(--text); stroke-width: 1.5; }
+    .logo-stack { flex-direction: column; gap: 0.7rem; }
+    .logo.logo-stack .logo-mark { width: 52px; height: 88px; stroke-width: 1.6; }
+    .logo-stack .logo-name { font-size: 2rem; }
+    .logo-stack .logo-sub { font-size: 0.7rem; margin-top: 6px; }
     .logo-text { display: flex; flex-direction: column; align-items: center; }
     .logo-name { font-family: var(--serif); font-size: 1.45rem; font-weight: 600; letter-spacing: 0.01em; }
     .logo-sub { font-size: 0.55rem; letter-spacing: 0.45em; text-transform: uppercase; color: var(--text-soft); margin-top: 3px; padding-left: 0.45em; }
@@ -211,7 +215,7 @@
 
     /* ============ Line-art ============ */
     .lineart { fill: none; stroke: var(--line); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
-    .nail { fill: var(--accent); stroke: var(--accent-hover); stroke-width: 0.8; }
+    .nail { fill: var(--nail-fill, var(--accent)); }
 
     .divider {
       display: block;
@@ -287,15 +291,16 @@
     .hero-visual { position: relative; max-width: 440px; width: 100%; margin: 0 auto; }
     .hero-visual .hero-art {
       position: absolute;
-      width: 78%;
+      width: 46%;
       height: auto;
-      aspect-ratio: 1 / 1;
-      right: -20%;
-      top: -17%;
+      aspect-ratio: 590 / 1005;
+      right: -13%;
+      top: -15%;
+      --nail-fill: rgba(226, 184, 172, 0.6);
       z-index: 0;
     }
-    .hero-visual .hero-art { stroke-width: 1.2; }
-    .hero-visual { margin-top: 2rem; }
+    .hero-visual .hero-art { stroke-width: 1.3; }
+    .hero-visual { margin-top: 3.5rem; }
     @media (min-width: 960px) { .hero-visual { margin-top: 0; } }
     .hero-photo {
       position: relative;
@@ -621,7 +626,7 @@
       .container { padding: 0 2.5rem; }
       .main-nav { display: flex; gap: 2rem; }
       .logo-name { font-size: 1.65rem; }
-      .logo-mark { width: 34px; height: 34px; }
+      .logo .logo-mark { width: 28px; height: 48px; }
 
       .hero { padding-top: calc(var(--header-h) + 3.5rem); padding-bottom: 6rem; min-height: 92vh; display: flex; align-items: center; }
       .hero-grid { grid-template-columns: 1.05fr 1fr; gap: 4rem; }
@@ -656,19 +661,19 @@
   <!-- ===== Simboluri SVG reutilizabile (line-art) ===== -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
-      <!-- Mâna în stilul logoului -->
-      <symbol id="hand" viewBox="0 0 220 220">
-        <path d="M58 214 C 66 190, 72 166, 74 140"/>
-        <path d="M74 140 C 70 116, 70 88, 78 62 C 81 53, 92 54, 92 64 C 90 84, 90 104, 96 124"/>
-        <path d="M96 124 C 96 96, 100 66, 110 40 C 114 31, 126 34, 124 44 C 118 70, 114 96, 116 122"/>
-        <path d="M116 122 C 122 100, 128 80, 140 62 C 145 55, 155 60, 152 68 C 144 88, 138 106, 136 128"/>
-        <path d="M136 128 C 146 116, 160 106, 172 102 C 180 100, 184 109, 177 114 C 164 124, 154 138, 148 154 C 142 172, 140 192, 142 214"/>
-        <path d="M96 124 C 100 130, 110 132, 116 122" opacity=".6"/>
-        <path d="M116 122 C 122 130, 132 132, 136 128" opacity=".6"/>
-        <path class="nail" d="M80 66 C 80 58, 90 57, 90 66 C 89 72, 81 72, 80 66 Z"/>
-        <path class="nail" d="M112 46 C 113 37, 123 38, 122 47 C 120 53, 112 53, 112 46 Z"/>
-        <path class="nail" d="M141 69 C 144 61, 153 63, 150 71 C 147 76, 140 75, 141 69 Z"/>
-        <path class="nail" d="M171 107 C 175 101, 183 106, 177 112 C 173 115, 168 112, 171 107 Z"/>
+      <!-- Mâna din logo (redesenată vectorial) -->
+      <symbol id="hand" viewBox="40 85 590 1005">
+        <path vector-effect="non-scaling-stroke" d="M290 1070 C 230 975, 150 870, 85 780 C 55 745, 52 715, 62 690 C 70 660, 88 620, 92 560 C 96 440, 130 290, 168 140 C 172 110, 210 92, 226 132"/>
+        <path vector-effect="non-scaling-stroke" d="M226 132 C 255 170, 262 230, 252 280 C 246 310, 238 335, 228 358"/>
+        <path vector-effect="non-scaling-stroke" d="M100 600 C 104 500, 140 430, 200 385 C 260 340, 330 290, 420 230, 468 202 C 494 190, 502 222, 482 245 C 460 275, 420 310, 380 345 C 330 390, 290 440, 262 488"/>
+        <path vector-effect="non-scaling-stroke" d="M82 765 C 100 680, 165 575, 262 488 C 320 445, 400 390, 462 362 C 520 340, 582 340, 592 358 C 598 375, 582 392, 566 400 C 520 432, 420 492, 330 556 C 260 610, 210 700, 175 795"/>
+        <path vector-effect="non-scaling-stroke" d="M300 640 C 340 598, 410 560, 470 538 C 530 518, 592 512, 603 528 C 610 546, 590 566, 566 584 C 510 622, 430 660, 386 700 C 346 738, 312 800, 290 845"/>
+        <path vector-effect="non-scaling-stroke" d="M440 690 C 500 760, 560 840, 575 920 C 584 975, 582 1035, 580 1078"/>
+        <path vector-effect="non-scaling-stroke" d="M320 812 C 380 858, 466 900, 506 958 C 522 982, 534 1008, 540 1024"/>
+        <path vector-effect="non-scaling-stroke" class="nail" d="M160 250 C 158 190, 172 128, 194 108 C 212 98, 226 118, 222 150 C 214 200, 196 240, 160 250 Z"/>
+        <path vector-effect="non-scaling-stroke" class="nail" d="M355 272 C 392 240, 438 208, 468 202 C 492 198, 496 224, 474 246 C 440 278, 392 296, 355 272 Z"/>
+        <path vector-effect="non-scaling-stroke" class="nail" d="M440 405 C 480 370, 540 346, 576 350 C 596 354, 592 380, 570 396 C 530 422, 470 432, 440 405 Z"/>
+        <path vector-effect="non-scaling-stroke" class="nail" d="M466 572 C 502 542, 560 518, 596 522 C 612 528, 606 552, 584 564 C 546 586, 496 596, 466 572 Z"/>
       </symbol>
 
       <!-- Ramură fină pentru colțuri -->
@@ -702,7 +707,7 @@
     <div class="container">
       <a href="#top" class="logo" aria-label="Crasmira Nails — începutul paginii">
         <!-- Înlocuiește cu logoul real: <img src="images/logo.png" alt="Crasmira Nails"> -->
-        <svg class="logo-mark lineart" aria-hidden="true" style="stroke:var(--text);stroke-width:5"><use href="#hand"/></svg>
+        <svg class="logo-mark lineart" aria-hidden="true"><use href="#hand"/></svg>
         <span class="logo-text">
           <span class="logo-name">Crasmira</span>
           <span class="logo-sub">Nails</span>
@@ -931,7 +936,7 @@
           </li>
           <li class="step reveal reveal-d2">
             <div class="step-icon">
-              <svg class="lineart" viewBox="0 0 220 220" aria-hidden="true" style="stroke-width:6">
+              <svg class="lineart" aria-hidden="true" style="width:30px;height:50px">
                 <use href="#hand"/>
               </svg>
             </div>
@@ -1024,8 +1029,8 @@
   <!-- ===== Footer ===== -->
   <footer class="site-footer">
     <div class="container">
-      <a href="#top" class="logo" aria-label="Crasmira Nails — înapoi sus">
-        <svg class="logo-mark lineart" aria-hidden="true" style="stroke:var(--text);stroke-width:5"><use href="#hand"/></svg>
+      <a href="#top" class="logo logo-stack" aria-label="Crasmira Nails — înapoi sus">
+        <svg class="logo-mark lineart" aria-hidden="true"><use href="#hand"/></svg>
         <span class="logo-text">
           <span class="logo-name">Crasmira</span>
           <span class="logo-sub">Nails</span>
