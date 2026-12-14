@@ -2,8 +2,9 @@
 
 Site one-page pentru Crasmira Nails, manichiură în Costuleni. Totul (HTML, CSS și JS) e într-un singur fișier: `index.html`.
 
-## Imagini de adăugat în `images/`
-Până pui pozele, în locul fiecăreia apare un chenar cu numele fișierului.
+## Imagini în `images/`
+Pozele lucrărilor sunt deja puse (fără metadate EXIF). Dacă un fișier lipsește, în locul lui apare un chenar cu numele lui.
+`despre.jpg` e momentan o lucrare: înlocuiește-o cu un portret al Crasmirei sau cu masa de lucru.
 
 | Fișier | Ce poză |
 |---|---|

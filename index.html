@@ -420,6 +420,8 @@
     }
     .section-alt .gallery-item { background: #E2CFBE; }
     .gallery-item .ph { border-radius: var(--radius-sm); background: transparent; }
+    .gallery-item .ph img { height: auto; }
+    .gallery-item .ph.is-missing { aspect-ratio: 3 / 4; }
     .gallery-item:hover img { transform: scale(1.03); }
     .gallery-item.is-hidden { display: none; }
     .ratio-tall { aspect-ratio: 3 / 4; }
@@ -744,7 +746,7 @@
         <div class="hero-visual reveal reveal-d1">
           <svg class="hero-art lineart" aria-hidden="true"><use href="#hand"/></svg>
           <div class="ph hero-photo" data-placeholder="images/hero.jpg — poză mâini, cadru strâns pe unghii">
-            <img src="images/hero.jpg" alt="Mâini cu manichiură nude lăptoasă, formă migdală, realizată de Crasmira Nails" width="880" height="1100" fetchpriority="high">
+            <img src="images/hero.jpg" alt="Mână cu manichiură albă perlată pe unghii migdală, cu o pietricică discretă pe inelar, realizată de Crasmira Nails" width="720" height="922" fetchpriority="high">
           </div>
           <div class="hero-badge">
             <strong>Instrumente sterile</strong>
@@ -759,7 +761,7 @@
       <svg class="corner corner-tl lineart" aria-hidden="true"><use href="#sprig"/></svg>
       <div class="container about-grid">
         <div class="ph about-photo reveal" data-placeholder="images/despre.jpg — portretul Crasmirei sau masa de lucru">
-          <img src="images/despre.jpg" alt="Crasmira la masa de lucru, pregătind instrumentele pentru manichiură" loading="lazy" width="800" height="1000">
+          <img src="images/despre.jpg" alt="French alb pe bază lăptoasă, fotografiat la masa de lucru, cu borcanele de gel în fundal" loading="lazy" width="720" height="949">
         </div>
         <div class="about-text">
           <span class="eyebrow reveal">Despre mine</span>
@@ -857,41 +859,41 @@
         </div>
 
         <div class="gallery" id="gallery">
-          <button class="gallery-item reveal" data-cat="nude" aria-label="Mărește: manichiură nude lăptoasă pe unghii scurte">
-            <div class="ph ratio-tall" data-placeholder="images/galerie-01.jpg"><img src="images/galerie-01.jpg" alt="Manichiură nude lăptoasă pe unghii scurte, formă ovală" loading="lazy"></div>
+          <button class="gallery-item reveal" data-cat="nude" aria-label="Mărește: manichiură lăptoasă pe unghii migdală, cu linii fine negre desenate pe două unghii">
+            <div class="ph" data-placeholder="images/galerie-01.jpg"><img src="images/galerie-01.jpg" alt="Manichiură lăptoasă pe unghii migdală, cu linii fine negre desenate pe două unghii" loading="lazy" width="720" height="920"></div>
           </button>
-          <button class="gallery-item reveal" data-cat="french" aria-label="Mărește: french clasic alb fin">
-            <div class="ph ratio-sq" data-placeholder="images/galerie-02.jpg"><img src="images/galerie-02.jpg" alt="French clasic cu linie albă fină, formă migdală" loading="lazy"></div>
+          <button class="gallery-item reveal reveal-d1" data-cat="french" aria-label="Mărește: french roșu pe unghii pătrate lungi, cu o fundiță roșie în relief pe inelar">
+            <div class="ph" data-placeholder="images/galerie-02.jpg"><img src="images/galerie-02.jpg" alt="French roșu pe unghii pătrate lungi, cu o fundiță roșie în relief pe inelar" loading="lazy" width="720" height="945"></div>
           </button>
-          <button class="gallery-item reveal" data-cat="nude" aria-label="Mărește: gel nude roz pe unghia naturală">
-            <div class="ph ratio-long" data-placeholder="images/galerie-03.jpg"><img src="images/galerie-03.jpg" alt="Gel roz-nude pe unghia naturală, finisaj lucios" loading="lazy"></div>
+          <button class="gallery-item reveal reveal-d2" data-cat="color" aria-label="Mărește: manichiură albastru-deschis pe unghii pătrate, cu pietricele strălucitoare la baza inelarului">
+            <div class="ph" data-placeholder="images/galerie-03.jpg"><img src="images/galerie-03.jpg" alt="Manichiură albastru-deschis pe unghii pătrate, cu pietricele strălucitoare la baza inelarului" loading="lazy" width="720" height="932"></div>
           </button>
-          <button class="gallery-item reveal" data-cat="color" aria-label="Mărește: manichiură într-o nuanță caldă de vișiniu">
-            <div class="ph ratio-tall" data-placeholder="images/galerie-04.jpg"><img src="images/galerie-04.jpg" alt="Manichiură în nuanță caldă de vișiniu, unghii medii" loading="lazy"></div>
+          <button class="gallery-item reveal" data-cat="nude" aria-label="Mărește: manichiură lăptoasă pe unghii migdală, cu flori uscate portocalii pe inelar">
+            <div class="ph" data-placeholder="images/galerie-04.jpg"><img src="images/galerie-04.jpg" alt="Manichiură lăptoasă pe unghii migdală, cu flori uscate portocalii pe inelar" loading="lazy" width="720" height="930"></div>
           </button>
-          <button class="gallery-item reveal" data-cat="french" aria-label="Mărește: french lăptos cu vârf subțire">
-            <div class="ph ratio-tall" data-placeholder="images/galerie-05.jpg"><img src="images/galerie-05.jpg" alt="French pe bază lăptoasă cu vârf alb subțire" loading="lazy"></div>
+          <button class="gallery-item reveal reveal-d1" data-cat="french" aria-label="Mărește: french alb pe bază lăptoasă, pe unghii pătrate">
+            <div class="ph" data-placeholder="images/galerie-05.jpg"><img src="images/galerie-05.jpg" alt="French alb pe bază lăptoasă, pe unghii pătrate" loading="lazy" width="720" height="949"></div>
           </button>
-          <button class="gallery-item reveal" data-cat="nude" aria-label="Mărește: design minimalist cu linii fine pe bază nude">
-            <div class="ph ratio-sq" data-placeholder="images/galerie-06.jpg"><img src="images/galerie-06.jpg" alt="Design minimalist cu linii fine aurii pe bază nude" loading="lazy"></div>
+          <button class="gallery-item reveal reveal-d2" data-cat="color" aria-label="Mărește: manichiură albastru-pal pe unghii scurte pătrate, cu inimioare roșii">
+            <div class="ph" data-placeholder="images/galerie-06.jpg"><img src="images/galerie-06.jpg" alt="Manichiură albastru-pal pe unghii scurte pătrate, cu inimioare roșii" loading="lazy" width="719" height="931"></div>
           </button>
-          <button class="gallery-item reveal" data-cat="color" aria-label="Mărește: manichiură în nuanță pastelată">
-            <div class="ph ratio-sq" data-placeholder="images/galerie-07.jpg"><img src="images/galerie-07.jpg" alt="Manichiură în nuanță pastelată de piersică" loading="lazy"></div>
+          <button class="gallery-item reveal" data-cat="nude" aria-label="Mărește: unghii lungi pătrate cu bază lăptoasă, inscripția „think less, feel more” și o cruciuliță din pietricele">
+            <div class="ph" data-placeholder="images/galerie-07.jpg"><img src="images/galerie-07.jpg" alt="Unghii lungi pătrate cu bază lăptoasă, inscripția „think less, feel more” și o cruciuliță din pietricele" loading="lazy" width="720" height="944"></div>
           </button>
-          <button class="gallery-item reveal" data-cat="french" aria-label="Mărește: french colorat cu vârf nude">
-            <div class="ph ratio-long" data-placeholder="images/galerie-08.jpg"><img src="images/galerie-08.jpg" alt="French modern cu vârf în nuanță bej, unghii lungi" loading="lazy"></div>
+          <button class="gallery-item reveal reveal-d1" data-cat="french" aria-label="Mărește: french alb discret pe unghii scurte, cu model în carouri pe inelar">
+            <div class="ph" data-placeholder="images/galerie-08.jpg"><img src="images/galerie-08.jpg" alt="French alb discret pe unghii scurte, cu model în carouri pe inelar" loading="lazy" width="720" height="946"></div>
           </button>
-          <button class="gallery-item reveal" data-cat="nude" aria-label="Mărește: construcție cu gel nude, formă pătrată moale">
-            <div class="ph ratio-tall" data-placeholder="images/galerie-09.jpg"><img src="images/galerie-09.jpg" alt="Construcție cu gel nude, formă pătrată cu colțuri rotunjite" loading="lazy"></div>
+          <button class="gallery-item reveal reveal-d2" data-cat="color" aria-label="Mărește: manichiură maro-ciocolată, lucioasă, pe unghii migdală">
+            <div class="ph" data-placeholder="images/galerie-09.jpg"><img src="images/galerie-09.jpg" alt="Manichiură maro-ciocolată, lucioasă, pe unghii migdală" loading="lazy" width="720" height="943"></div>
           </button>
-          <button class="gallery-item reveal" data-cat="color" aria-label="Mărește: manichiură roșu clasic">
-            <div class="ph ratio-tall" data-placeholder="images/galerie-10.jpg"><img src="images/galerie-10.jpg" alt="Manichiură roșu clasic pe unghii scurte, formă ovală" loading="lazy"></div>
+          <button class="gallery-item reveal" data-cat="nude" aria-label="Mărește: manichiură albă lăptoasă pe unghii pătrate, cu o perluță mică pe inelar">
+            <div class="ph" data-placeholder="images/galerie-10.jpg"><img src="images/galerie-10.jpg" alt="Manichiură albă lăptoasă pe unghii pătrate, cu o perluță mică pe inelar" loading="lazy" width="720" height="956"></div>
           </button>
-          <button class="gallery-item reveal" data-cat="french" aria-label="Mărește: baby french discret">
-            <div class="ph ratio-sq" data-placeholder="images/galerie-11.jpg"><img src="images/galerie-11.jpg" alt="Baby french discret, cu tranziție fină de la roz la alb" loading="lazy"></div>
+          <button class="gallery-item reveal reveal-d1" data-cat="nude" aria-label="Mărește: baby boomer, cu tranziție fină de la roz la alb, pe unghii migdală, cu buline negre pe inelar">
+            <div class="ph" data-placeholder="images/galerie-11.jpg"><img src="images/galerie-11.jpg" alt="Baby boomer, cu tranziție fină de la roz la alb, pe unghii migdală, cu buline negre pe inelar" loading="lazy" width="720" height="934"></div>
           </button>
-          <button class="gallery-item reveal" data-cat="nude" aria-label="Mărește: manichiură lăptoasă cu un accent minimalist">
-            <div class="ph ratio-long" data-placeholder="images/galerie-12.jpg"><img src="images/galerie-12.jpg" alt="Manichiură lăptoasă cu un mic accent minimalist pe inelar" loading="lazy"></div>
+          <button class="gallery-item reveal reveal-d2" data-cat="nude" aria-label="Mărește: manichiură albă perlată pe unghii migdală, cu o pietricică la baza inelarului">
+            <div class="ph" data-placeholder="images/galerie-12.jpg"><img src="images/galerie-12.jpg" alt="Manichiură albă perlată pe unghii migdală, cu o pietricică la baza inelarului" loading="lazy" width="720" height="922"></div>
           </button>
         </div>
       </div>
